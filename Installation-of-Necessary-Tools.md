@@ -1,3 +1,4 @@
+
 # Welcome to our first step for installing Ballsdex instance
 
 # Install Termux
@@ -31,5 +32,6 @@ Once you are inside the alpine Linux it will show like localhost: exact like the
 After you successfully login into alpine type apk update && apk upgrade 
 ![Screenshot_2024-08-12-22-02-36-54](https://github.com/user-attachments/assets/2002b759-88b3-4be5-96b7-1937fd57765a)
 
+![Screenshot_2024-08-12-22-07-08-96_84d3000e3f4017145260f7618db1d683](https://github.com/user-attachments/assets/61ad2fa1-2d24-4fba-97af-1f67523bfa72)
 
 This will also take some time once it's finished the first step is done you installed all Necessary tools you can move on to next page 
