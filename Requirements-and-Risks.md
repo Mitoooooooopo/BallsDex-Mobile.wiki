@@ -22,6 +22,8 @@ While you can a host a ballsdex instance on mobile it comes with some Risks beca
 
 # No support, if your running on mobile you may get some new errors and maybe won't get support from official Ballsdex self host server so you will have to fix those issues yourself (you can also create a issue on this github explain your problems) 
 
+# Faster battery draining your phone battery will drain more faster 
+
 # phone Blast, lol most likely nothing like this will happen but in case just take care of it if phone get too overwhelmed/heating just turn off the bot and let it cool 
 So overall new phones with a higher ram and proccser like Snapdragon 725 and higher would likely best for this 
 
