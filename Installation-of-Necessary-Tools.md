@@ -24,7 +24,7 @@ This will take a few minutes once it's completed type
 This will successfully take you into the alpine Linux 
 
 ![IMG_20240812_220031](https://github.com/user-attachments/assets/8cdd3b1b-68f4-4d85-a07f-52db5e12a16b)
-![Screenshot_2024-08-12-21-59-58-30_84d3000e3f4017145260f7618db1d683](https://github.com/user-attachments/assets/d8c8ea16-6806-4901-85d6-f6adb6d24a72)
+![Screenshot_2024-08-12-22-00-04-50_84d3000e3f4017145260f7618db1d683](https://github.com/user-attachments/assets/9ae0f1b4-04d6-4dee-9177-5ea69df1a5d9)
 
 Once you are inside the alpine Linux it will show like localhost: exact like the above picture
 
