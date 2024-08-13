@@ -43,7 +43,7 @@ Run Nano config.yml to open the file
 
 ![IMG_20240813_210127](https://github.com/user-attachments/assets/a94be1b6-fbf7-43bd-ab10-00689e5b5f51)
 
-You can see this configuration file and set up your config after that you can close it by hitting CTRL Then C on the tab 
+You can see this configuration file and set up your config after that you can close it by hitting CTRL on tab down Then C on your keyboard 
 
 ## starting the bot 
 Now it's time to turn on the bot first run this on the 
@@ -59,7 +59,7 @@ Now it's done you should able to start your bot now by this command
 ![Screenshot_2024-08-13-21-14-50-62](https://github.com/user-attachments/assets/f0091608-f5a5-4c6a-b5f3-63ee911927ad) 
 
 Now your bot is successfully started you can access and add collectibles to the bot now 
-And Now you successfully made a Dex bot running on your mobile hit CTRL Then C on the tab down to shut down the bot 
+And Now you successfully made a Dex bot running on your mobile hit CTRL on tab down C on your keyboard to shut down the bot 
 
 ## ways to start 
 
