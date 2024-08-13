@@ -10,22 +10,30 @@ Now type `psql` this should direct you to the postgres mange section
 Like in above picture
 
 Once successfully inside the shell create a user by running this command
+
 `CREATE USER your username WITH PASSWORD 'your password for the user';`
 This will successfully create the user
 
-Now grand the user super user permission by running this command in psql shell
-`ALTER USER the exact same username you used for command above WITH SUPERUSER;`
+Now grand the user super user permission by running this command in psql shell 
+
+`ALTER USER the exact same username you used for command above WITH SUPERUSER;` 
+
 This will grand your user super user privileges
 
-Now make a database by running this command
+Now make a database by running this command 
+
 `CREATE DATABASE a database name make sure it dond have space;` 
+
 This will create the database 
 
-Now handover the database to user you just created by running this command 
+Now handover the database to user you just created by running this command  
+
 `ALTER DATABASE your database name OWNER TO your username;` 
+
 This will assign the ownership of the database to user you just made 
 
-Now Grand full permission (optional but In case) 
+Now Grand full permission (optional but In case)  
+
 `GRANT ALL PRIVILEGES ON DATABASE database name TO username;` 
 
 If all this became successful you are done now just exit the shell by entering \q this will return you to /root $ then enter exit to return back to localhost (normal user) 
