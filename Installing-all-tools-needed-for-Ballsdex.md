@@ -41,3 +41,5 @@ This is text editor
 `sudo apk add Python3`
 
 Then after installing python run `sudo apk add py3-pip`
+
+Once you successfully installed all them you are ready to go on next page
